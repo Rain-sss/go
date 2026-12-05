@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>正在前往…</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{min-height:100vh;display:flex;align-items:center;justify-content:center;
+       background:#0f1115;color:#e8ecf4;font:16px/1.6 -apple-system,"PingFang SC",sans-serif}
+  .box{text-align:center;padding:32px 24px;max-width:420px}
+  .dot{width:10px;height:10px;border-radius:50%;background:#00a0e6;display:inline-block;
+       margin:0 3px;animation:b 1.2s infinite ease-in-out}
+  .dot:nth-child(2){animation-delay:.15s}.dot:nth-child(3){animation-delay:.3s}
+  @keyframes b{0%,80%,100%{opacity:.25;transform:scale(.8)}40%{opacity:1;transform:scale(1)}}
+  h1{font-size:17px;font-weight:500;margin:18px 0 6px}
+  p{font-size:13px;color:#8a93a6}
+  a{display:inline-block;margin-top:22px;padding:12px 28px;border-radius:10px;
+    background:#00a0e6;color:#fff;text-decoration:none;font-size:15px}
+</style>
+</head>
+<body>
+<div class="box">
+  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+  <h1>正在前往目的地</h1>
+  <p>如果没有自动跳转，点下面的按钮</p>
+  <a id="go" href="https://www.kmdian.com/shop/chuli?from=bili">进入</a>
+</div>
+<script>
+  var URL="https://www.kmdian.com/shop/chuli?from=bili";
+  document.getElementById("go").href=URL;
+  setTimeout(function(){location.replace(URL);},300);
+</script>
+</body>
+</html>
